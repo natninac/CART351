@@ -70,6 +70,34 @@ I have also been thinking about information logging and how our own relationship
 
 		Some people seemed excited to try this tool on their own, so I would love to look into making it public. Some of my classmates have used Render to publish their websites, which I might look into as well.
 	</section>
+
+	    <section>
+	<h4> WEEK 9: NOV 30th </h4>
+	<article> This week was dedicated to exercise 3, which was about writing MongoDB queries and visualizing the results. We were given a fictional survey of 1000 entries about how an event affects someone's mood depending on the weather and the day. I had to write four queries: entries with a positive after mood, all entries sorted by event, entries on a Monday or Tuesday sorted by the event's affect strength, and entries where both the start and after moods are negative, sorted by weather. The queries themselves were fairly straightforward once I understood how filtering and sorting work in MongoDB, especially that all the filtering has to happen in the database and not in the JS.
+
+		The visualizations were the more challenging part. We had to design a unique one for each query, without just copying the examples and changing the colors. It was a good exercise in thinking about how the same data can tell a different story depending on how it is shown.
+
+		This exercise also made me realize how much MongoDB could help my mini project. In the first version of Journal, every entry was appended to a JSON file and all the reports were in one shared list. With a database, I could query entries by name and start connecting one person's entries to each other, which is exactly what I need to build a profile.
+</article>
+	</section>
+	  <section>
+	<h4> WEEK 10: DEC 7th </h4>
+	<article> This week I worked on mini project 2, which is a second iteration of Journal. The main feedback I got last time was to reveal things gradually instead of exposing everything at once, so that it becomes apparent over time how much is being tracked. I also kept thinking about the two paths my teammates pointed out (therapy tool vs commentary on data and profiling), and decided to lean towards the first one.
+
+		The biggest change is that each name now has its own profile page. I moved all the entries to MongoDB, and this time the text of the entry is saved as well, so the profile shows your own words next to the metadata. My first attempt at interpreting the data was a "what it means" section at the bottom of each report, written in the past tense, but it was easy to miss and read like a footnote. I moved it to the top of the profile, made it bigger, and rewrote it in the present tense so it reads like a statement about the person ("you write mostly about facts and events").
+
+		I also considered unlocking parts of the report after a certain number of entries, but it felt arbitrary and like it didn't really serve the idea. I'd rather the reveal come from the user writing more and the profile having more to compare.
+</article>
+	</section>
+	  <section>
+	<h4> WEEK 11: DEC 8th </h4>
+	<article> This class I finished mini project 2 and presented it to the class. The last feature I added compares the latest entry with the person's usual pattern. I first tried comparing raw numbers between the first and last entries (ex: words per minute going from 50 to 10), but it felt lifeless. Now, when an entry breaks the pattern, the profile rewrites the verdict ("usually the words come easily, but today the words came slowly") with the change in bold red. I like that it feels both helpful and a little invasive, which is the tension I wanted.
+
+		Seeing the text next to the analysis also made the tool's flaws more obvious. I wrote about eating chicken in one entry, and spaCy flagged "chicken" as a negative word. I think these moments are important, because they show users that the assumptions shouldn't be taken as-is.
+
+		If I keep working on this, I would like to work on something that was suggested to me by my classmates and prof: allowing users to customize their experience. I'm also still interested in doing some user testing on it. This project also connects back to my research on journaling, so I'm curious to see where it goes next.
+</article>
+	</section>
 	  
 </main>
   <!-- the footer div -->
